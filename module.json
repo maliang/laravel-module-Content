@@ -1,0 +1,24 @@
+{
+    "name": "Content",
+    "alias": "content",
+    "description": "内容管理系统，提供文章、分类、标签、页面管理功能，支持会员投稿",
+    "keywords": ["content", "article", "page"],
+    "version": "1.0.0",
+    "type": "business",
+    "priority": 0,
+    "source": "local",
+    "market_id": null,
+    "repository": null,
+    "requires": ["Member", "FileStorage"],
+    "license": {
+        "type": "free",
+        "key": null,
+        "domains": null,
+        "expires_at": null
+    },
+    "providers": [
+        "Modules\\Content\\Providers\\ContentServiceProvider",
+        "Modules\\Content\\Providers\\RouteServiceProvider"
+    ],
+    "files": []
+}
